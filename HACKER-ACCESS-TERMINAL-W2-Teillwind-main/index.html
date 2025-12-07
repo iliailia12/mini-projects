@@ -1,0 +1,85 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hacker Access Terminal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      background-color: #000000;
+      font-family: 'Share Tech Mono', monospace;
+    }
+    .glow-green {
+      text-shadow:
+        0 0 5px #39ff14,
+        0 0 10px #39ff14,
+        0 0 20px #39ff14,
+        0 0 40px #39ff14;
+      color: #39ff14;
+    }
+    .glow-border {
+      border-color: #39ff14;
+      box-shadow:
+        0 0 10px #39ff14,
+        0 0 20px #39ff14,
+        0 0 30px #39ff14,
+        0 0 40px #39ff14;
+    }
+    .glow-button {
+      color: #39ff14;
+      border-color: #39ff14;
+      box-shadow:
+        0 0 5px #39ff14,
+        0 0 10px #39ff14,
+        0 0 20px #39ff14;
+      background-color: transparent;
+    }
+    .glow-button:hover {
+      background-color: #39ff14;
+      color: black;
+      box-shadow:
+        0 0 10px #39ff14,
+        0 0 20px #39ff14,
+        0 0 30px #39ff14;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+  <div
+    class="w-full max-w-xs bg-black rounded-lg glow-border p-6 space-y-6"
+    style="box-shadow: 0 0 30px #39ff14, 0 0 60px #39ff14, 0 0 90px #39ff14, 0 0 120px #39ff14;"
+  >
+    <h1 class="text-green-500 glow-green text-center text-lg md:text-xl font-semibold tracking-widest">
+      HACKER ACCESS TERMINAL
+    </h1>
+    <form class="space-y-4">
+      <input
+        type="text"
+        placeholder="Username"
+        class="w-full rounded-md border-2 border-green-600 bg-black text-green-500 placeholder-green-700 px-3 py-2 text-center text-sm md:text-base focus:outline-none glow-border"
+      />
+      <input
+        type="password"
+        placeholder="Password"
+        class="w-full rounded-md border-2 border-green-600 bg-black text-green-500 placeholder-green-700 px-3 py-2 text-center text-sm md:text-base focus:outline-none glow-border"
+      />
+      <div class="flex justify-center">
+        <button
+          type="submit"
+          class="glow-button border-2 rounded-md px-6 py-1 text-sm md:text-base font-semibold tracking-widest"
+        >
+          LOGIN
+        </button>
+      </div>
+    </form>
+    <textarea
+      rows="5"
+      class="w-full rounded-md border-2 border-green-600 bg-black text-green-500 placeholder-green-700 px-3 py-2 text-sm md:text-base focus:outline-none glow-border resize-none"
+    ></textarea>
+  </div>
+</body>
+</html>

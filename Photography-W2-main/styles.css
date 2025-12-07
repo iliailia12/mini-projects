@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;    /* ვერ გადავწყვიტე/* 
+}
+
+/* ნავბარის სტილი*/
+.navbar {
+    background-color: #444; 
+    color: white;
+    padding: 15px 20px; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);  /*ვერ გადავწყვიტე  */
+
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin-right: 20px; 
+}
+
+.navbar ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: color 0.3s, border-bottom 0.3s; 
+}
+
+.navbar ul li a:hover {
+    color: #000000; /* ვერ გადავწყვიტე */
+}
+
+.navbar ul li a.active {
+    font-weight: bold;
+    border-bottom: 2px solid #ffcc00; 
+}
+
+/* გალერიის  სტილი*/
+.gallery {
+    padding: 20px;
+    max-width: 1200px; /* ვერ გადავწყვიტე */
+    margin: auto; 
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* სურათის სტილი */
+.images {
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 20px; /*სპეისი სურატებზე */
+}
+
+/* ქარდის სტილი */
+.card {
+    background-color: rgb(255, 255, 255); 
+    border: 1px solid #ffffff; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+
+.card img {
+    width: 100%; 
+    height: auto; 
+}
+
+.card-title {
+    font-size: 18px; 
+    margin: 10px; 
+    text-align: center; 
+    font-weight: bold; 
+}
+
+.card-description {
+    font-size: 14px; 
+    margin: 10px; 
+    text-align: center; 
+    color: #666; 
+}
+
+/* რენსპონსივი */
+@media (max-width: 768px) {
+    .navbar ul li {
+        margin-right: 20px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul li {
+        margin-right: 15px; 
+    }
+}

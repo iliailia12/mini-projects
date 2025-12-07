@@ -1,0 +1,160 @@
+ /* Reset and base */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background-color: #00172F;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    font-family: 'Inter', sans-serif;
+    color: white;
+  }
+  .container {
+    max-width: 900px;
+    width: 100%;
+    position: relative;
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+  .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: linear-gradient(45deg, #00172F, #003B3B, #004D4D);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+  }
+  @media (min-width: 768px) {
+    .inner {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 3rem;
+      padding: 2.5rem;
+    }
+  }
+  .left {
+    flex: 1;
+  }
+  .logos {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 3rem;
+    margin-bottom: 1.5rem;
+  }
+  .logo-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .logo-group img {
+    width: 2.5rem;
+    height: 2.5rem;
+    object-fit: contain;
+  }
+  .logo-text {
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .logo-text.smaller {
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
+  .divider {
+    border-left: 2px solid #2ca78f;
+    height: 2rem;
+  }
+  h1 {
+    font-weight: 800;
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin: 0 0 0.5rem 0;
+    color: #7FFFD4;
+  }
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 4rem;
+    }
+  }
+  h1 .highlight {
+    color: #2ca78f;
+  }
+  p.subtitle {
+    font-style: italic;
+    font-size: 1.125rem;
+    letter-spacing: 0.2em;
+    margin: 0 0 1.5rem 0;
+  }
+  button.panel-btn {
+    border: 2px solid #2ca78f;
+    color: #2ca78f;
+    border-radius: 9999px;
+    padding: 0.25rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    background: transparent;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  button.panel-btn:hover,
+  button.panel-btn:focus {
+    background-color: #2ca78f;
+    color: #00172F;
+    outline: none;
+  }
+  .event-details {
+    border: 2px solid #2ca78f;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    max-width: 400px;
+    font-family: monospace, monospace;
+    font-size: 0.875rem;
+    letter-spacing: 0.2em;
+    color: white;
+  }
+  .event-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+  }
+  .event-row:last-child {
+    margin-bottom: 0;
+  }
+  .event-row span:nth-child(2) {
+    margin: 0 0.5rem;
+  }
+  .event-row sup {
+    font-size: 0.6rem;
+    vertical-align: super;
+  }
+  .event-row strong {
+    font-weight: 700;
+  }
+  .right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+  }
+  .right img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .tiktok-handle {
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+    color: white;
+    font-family: monospace, monospace;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }

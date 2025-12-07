@@ -1,0 +1,423 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link  rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+  <title>Navbar with Hover Effects</title>
+  <style>
+    
+  nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      font-family: 'Inter', sans-serif;
+    }
+    nav > div:first-child {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    nav > div:first-child span:first-child {
+      font-weight: 800;
+      font-size: 1.125rem; /* text-lg */
+      color: #000000;
+      transition: color 0.3s ease;
+    }
+    nav > div:first-child span:last-child {
+      font-weight: 800;
+      font-size: 1.125rem; /* text-lg */
+      color: #7B8B0E;
+      transition: color 0.3s ease;
+    }
+    nav ul {
+      display: none;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 2.5rem;
+      font-weight: 400;
+      font-size: 1rem; /* text-base */
+      color: #000000;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #000000;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #7B8B0E;
+    }
+    nav > div:last-child {
+      display: none;
+      align-items: center;
+      gap: 1rem;
+      font-weight: 400;
+      font-size: 0.875rem; /* text-sm */
+      color: #7B8B0E;
+    }
+    nav > div:last-child a {
+      text-decoration: none;
+      color: #7B8B0E;
+      font-weight: 400;
+      font-size: 0.875rem;
+      transition: color 0.3s ease;
+    }
+    nav > div:last-child a:hover {
+      color: #000000;
+    }
+    nav > div:last-child button {
+      background: none;
+      border: none;
+      color: #000000;
+      font-size: 1.125rem; /* text-lg */
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+    nav > div:last-child button:hover {
+      color: #7B8B0E;
+    }
+    /* Responsive for md and up (min-width: 768px) */
+    @media (min-width: 768px) {
+      nav ul {
+        display: flex;
+      }
+      nav > div:last-child {
+        display: flex;
+      }
+    }
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <nav>
+    <div>
+      <span>Mushroom House</span>
+      <br>
+      <span>Nature DELIGHT</span>
+    </div>
+    <ul>
+      <li><a href="#">Home</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Community</a></li>
+                <li><a href="">Portfolio</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Location</a></li>
+                <li><a href="">My Portfolio</a></li>
+                <li><a href="">Gallery</a></li>
+    </ul>
+    <div>
+      <a href="#">LOGIN</a>
+      <a href="#">Sing Up </a>
+      <button aria-label="Search">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+  </nav>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap");
+    body {
+      font-family: "Open Sans", sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-white text-gray-700">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 md:px-12 lg:px-16 py-12">
+   <!-- About Us Section -->
+   <div class="flex flex-col lg:flex-row lg:items-center lg:space-x-12">
+    <div class="lg:w-1/2">
+     <p class="text-xs font-semibold text-amber-700 uppercase mb-1">
+      About Us
+     </p>
+     <h1 class="text-3xl font-extrabold text-gray-600 mb-3 leading-tight">
+      Agriculture Market
+     </h1>
+     <p class="text-xs text-gray-400 mb-6 max-w-md">
+      fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem ipsum is that it has a more-or-less normal distribution of letters, as opposed to using content here, content here, making it look like readable English.
+     </p>
+     <button class="bg-gray-900 text-white text-xs font-semibold px-6 py-2 rounded-sm hover:bg-gray-800 transition">
+      Learn More
+     </button>
+    </div>
+    <div class="lg:w-1/2 mt-8 lg:mt-0 flex justify-center relative max-w-md w-full">
+     <!-- Image Slider Container -->
+     <div class="relative w-full overflow-hidden rounded-md">
+      <img alt="Fresh vegetables including red and green peppers on a plant in a garden" class="rounded-md object-cover w-full h-72" id="slider-image" src="https://storage.googleapis.com/a1aa/image/5fb56211-e0ae-4465-1efe-d402d12fdf0f.jpg"/>
+      <!-- Prev Button -->
+      <button aria-label="Previous Image" class="absolute top-1/2 left-2 transform -translate-y-1/2 bg-gray-900 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition" id="prev-btn" type="button">
+       <i class="fas fa-chevron-left"></i>
+      </button>
+      <!-- Next Button -->
+      <button aria-label="Next Image" class="absolute top-1/2 right-2 transform -translate-y-1/2 bg-gray-900 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition" id="next-btn" type="button">
+       <i class="fas fa-chevron-right"></i>
+      </button>
+     </div>
+    </div>
+   </div>
+   <!-- Services Section -->
+   <div class="mt-20">
+    <p class="text-xs font-semibold text-amber-700 uppercase mb-1">
+     What We Do
+    </p>
+    <h2 class="text-xl font-extrabold text-gray-600 mb-8">
+     Services We Offer
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+     <!-- Card 1 -->
+     <div class="bg-white shadow-md rounded-md p-6 flex flex-col">
+      <img alt="Fresh vegetables including red and green peppers on a plant in a garden" class="rounded-md mb-4 object-cover h-48 w-full" height="300" src="https://storage.googleapis.com/a1aa/image/5fb56211-e0ae-4465-1efe-d402d12fdf0f.jpg" width="400"/>
+      <h3 class="text-xs font-bold text-gray-700 uppercase mb-2">
+       Fresh Vegetables
+      </h3>
+      <p class="text-xs text-gray-400 flex-grow">
+       sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+      </p>
+      <button class="mt-6 bg-gray-900 text-white text-xs font-semibold px-6 py-2 rounded-sm hover:bg-gray-800 transition self-start">
+       Read More
+      </button>
+     </div>
+     <!-- Card 2 -->
+     <div class="bg-white shadow-md rounded-md p-6 flex flex-col">
+      <img alt="Fresh carrots and green beans with other agriculture products in a basket" class="rounded-md mb-4 object-cover h-48 w-full" height="300" src="https://storage.googleapis.com/a1aa/image/0703101a-e68c-4529-0d23-1be230983500.jpg" width="400"/>
+      <h3 class="text-xs font-bold text-gray-700 uppercase mb-2">
+       Agriculture Products
+      </h3>
+      <p class="text-xs text-gray-400 flex-grow">
+       sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+      </p>
+      <button class="mt-6 bg-gray-900 text-white text-xs font-semibold px-6 py-2 rounded-sm hover:bg-gray-800 transition self-start">
+       Read More
+      </button>
+     </div>
+     <!-- Card 3 -->
+     <div class="bg-white shadow-md rounded-md p-6 flex flex-col">
+      <img alt="Close-up of ripe organic tomatoes on the vine with green leaves" class="rounded-md mb-4 object-cover h-48 w-full" height="300" src="https://storage.googleapis.com/a1aa/image/083a0ef5-0334-41ac-7648-fddde177a805.jpg" width="400"/>
+      <h3 class="text-xs font-bold text-gray-700 uppercase mb-2">
+       Organic Products
+      </h3>
+      <p class="text-xs text-gray-400 flex-grow">
+       sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+      </p>
+      <button class="mt-6 bg-gray-900 text-white text-xs font-semibold px-6 py-2 rounded-sm hover:bg-gray-800 transition self-start">
+       Read More
+      </button>
+     </div>
+    </div>
+   </div>
+   <!-- Gallery Section -->
+   <div class="mt-20">
+    <p class="text-xs font-semibold text-amber-700 uppercase mb-1">
+     Gallery
+    </p>
+    <h2 class="text-xl font-extrabold text-gray-600 mb-8">
+     Our Latest Photos
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+     <img alt="Close-up of fresh red tomatoes on the vine in a garden" class="rounded-md object-cover w-full h-40" height="160" src="https://storage.googleapis.com/a1aa/image/083a0ef5-0334-41ac-7648-fddde177a805.jpg" width="160"/>
+     <img alt="Fresh carrots and green beans with other agriculture products in a basket" class="rounded-md object-cover w-full h-40" height="160" src="https://storage.googleapis.com/a1aa/image/0703101a-e68c-4529-0d23-1be230983500.jpg" width="160"/>
+     <img alt="Fresh vegetables including red and green peppers on a plant in a garden" class="rounded-md object-cover w-full h-40" height="160" src="https://storage.googleapis.com/a1aa/image/5fb56211-e0ae-4465-1efe-d402d12fdf0f.jpg" width="160"/>
+     <img alt="Close-up image of blue grapes hanging on a vine with green leaves in the background" class="rounded-md object-cover w-full h-40" height="160" src="https://storage.googleapis.com/a1aa/image/dec4c5f0-6b95-4489-c973-40630fb9cf7c.jpg" width="160"/>
+    </div>
+   </div>
+   <!-- Testimonials Section -->
+   <div class="mt-20 max-w-3xl mx-auto">
+    <p class="text-xs font-semibold text-amber-700 uppercase mb-1 text-center">
+     Our Customers
+    </p>
+    <h2 class="text-xl font-extrabold text-gray-600 mb-8 text-center">
+     Testimonials
+    </h2>
+    <div class="relative">
+     <!-- Testimonial Slider -->
+     <div id="testimonial-slider" class="overflow-hidden rounded-md shadow-md bg-white p-6">
+      <div class="flex flex-col" id="testimonial-content">
+       <div class="flex items-center mb-4">
+        <img alt="Portrait of Dan Bolan, a client" class="rounded-full w-12 h-12 object-cover" height="48" id="testimonial-img" src="https://storage.googleapis.com/a1aa/image/0df4f923-0db5-4a3f-dfb5-e7433f602108.jpg" width="48"/>
+        <div class="ml-4">
+         <p class="text-sm font-semibold text-gray-700" id="testimonial-name">
+          Dan Bolan
+         </p>
+         <p class="text-xs text-gray-400" id="testimonial-role">
+          Client
+         </p>
+        </div>
+       </div>
+       <p class="text-xs text-gray-400 mb-4 leading-relaxed" id="testimonial-text">
+        readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their
+       </p>
+       <i class="fas fa-quote-left text-amber-700 text-lg">
+       </i>
+      </div>
+     </div>
+     <!-- Prev and Next Buttons -->
+     <button aria-label="Previous Testimonial" class="absolute top-1/2 left-0 transform -translate-y-1/2 bg-gray-900 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition" id="testimonial-prev" type="button" style="left:-2.5rem;">
+      <i class="fas fa-chevron-left"></i>
+     </button>
+     <button aria-label="Next Testimonial" class="absolute top-1/2 right-0 transform -translate-y-1/2 bg-gray-900 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition" id="testimonial-next" type="button" style="right:-2.5rem;">
+      <i class="fas fa-chevron-right"></i>
+     </button>
+    </div>
+   </div>
+  </div>
+  <!-- Why Choose Us Section -->
+  <div class="bg-[url('https://placehold.co/1920x300/png?text=Green+Leafy+Background')] bg-cover bg-center py-12">
+   <div class="max-w-7xl mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
+    <h2 class="text-white text-center font-extrabold text-lg mb-10">
+     WHAY CHOOSE US
+    </h2>
+    <div class="flex flex-wrap justify-center gap-10">
+     <div class="flex flex-col items-center bg-white bg-opacity-30 rounded-full w-24 h-24 justify-center">
+      <p class="text-white font-bold text-lg">
+       300+
+      </p>
+      <p class="text-white text-xs font-semibold uppercase mt-1 text-center max-w-[70px] leading-tight">
+       Regula Customers
+      </p>
+     </div>
+     <div class="flex flex-col items-center bg-white bg-opacity-30 rounded-full w-24 h-24 justify-center">
+      <p class="text-white font-bold text-lg">
+       30+
+      </p>
+      <p class="text-white text-xs font-semibold uppercase mt-1 text-center max-w-[70px] leading-tight">
+       Profissional Engineering
+      </p>
+     </div>
+     <div class="flex flex-col items-center bg-white bg-opacity-30 rounded-full w-24 h-24 justify-center">
+      <p class="text-white font-bold text-lg">
+       300+
+      </p>
+      <p class="text-white text-xs font-semibold uppercase mt-1 text-center max-w-[70px] leading-tight">
+       Points of Sale Goods
+      </p>
+     </div>
+     <div class="flex flex-col items-center bg-white bg-opacity-30 rounded-full w-24 h-24 justify-center">
+      <p class="text-white font-bold text-lg">
+       30+
+      </p>
+      <p class="text-white text-xs font-semibold uppercase mt-1 text-center max-w-[70px] leading-tight">
+       Awards Won
+      </p>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+   // Image slider
+   const images = [
+    {
+      src: "https://storage.googleapis.com/a1aa/image/5fb56211-e0ae-4465-1efe-d402d12fdf0f.jpg",
+      alt: "Fresh vegetables including red and green peppers on a plant in a garden"
+    },
+    {
+      src: "https://storage.googleapis.com/a1aa/image/0703101a-e68c-4529-0d23-1be230983500.jpg",
+      alt: "Fresh carrots and green beans with other agriculture products in a basket"
+    },
+    {
+      src: "https://storage.googleapis.com/a1aa/image/083a0ef5-0334-41ac-7648-fddde177a805.jpg",
+      alt: "Close-up of ripe organic tomatoes on the vine with green leaves"
+    },
+    {
+      src: "https://storage.googleapis.com/a1aa/image/dec4c5f0-6b95-4489-c973-40630fb9cf7c.jpg",
+      alt: "Close-up image of blue grapes hanging on a vine with green leaves in the background"
+    }
+   ];
+
+   let currentIndex = 0;
+   const sliderImage = document.getElementById("slider-image");
+   const prevBtn = document.getElementById("prev-btn");
+   const nextBtn = document.getElementById("next-btn");
+
+   function showImage(index) {
+     sliderImage.src = images[index].src;
+     sliderImage.alt = images[index].alt;
+   }
+
+   prevBtn.addEventListener("click", () => {
+     currentIndex = (currentIndex - 1 + images.length) % images.length;
+     showImage(currentIndex);
+   });
+
+   nextBtn.addEventListener("click", () => {
+     currentIndex = (currentIndex + 1) % images.length;
+     showImage(currentIndex);
+   });
+
+   // Testimonial slider
+   const testimonials = [
+    {
+      name: "Dan Bolan",
+      role: "Client",
+      img: "https://storage.googleapis.com/a1aa/image/0df4f923-0db5-4a3f-dfb5-e7433f602108.jpg",
+      text: "readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their"
+    },
+    {
+      name: "Mor Bolan",
+      role: "Client",
+      img: "https://storage.googleapis.com/a1aa/image/b9c92aa0-28a7-4432-a25b-875212194566.jpg",
+      text: "readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their"
+    }
+   ];
+
+   let testimonialIndex = 0;
+   const testimonialImg = document.getElementById("testimonial-img");
+   const testimonialName = document.getElementById("testimonial-name");
+   const testimonialRole = document.getElementById("testimonial-role");
+   const testimonialText = document.getElementById("testimonial-text");
+   const testimonialPrev = document.getElementById("testimonial-prev");
+   const testimonialNext = document.getElementById("testimonial-next");
+
+   function showTestimonial(index) {
+     const t = testimonials[index];
+     testimonialImg.src = t.img;
+     testimonialImg.alt = `Portrait of ${t.name}, a client`;
+     testimonialName.textContent = t.name;
+     testimonialRole.textContent = t.role;
+     testimonialText.textContent = t.text;
+   }
+
+   testimonialPrev.addEventListener("click", () => {
+     testimonialIndex = (testimonialIndex - 1 + testimonials.length) % testimonials.length;
+     showTestimonial(testimonialIndex);
+   });
+
+   testimonialNext.addEventListener("click", () => {
+     testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+     showTestimonial(testimonialIndex);
+   });
+
+   // Initialize testimonial slider
+   showTestimonial(testimonialIndex);
+  </script>
+ </body>
+</html>

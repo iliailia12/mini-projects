@@ -1,0 +1,200 @@
+ body {
+      margin: 0;
+      font-family: 'Kanit', sans-serif;
+      background-color: #F9F9F9;
+      position: relative;
+      overflow-x: hidden;
+    }
+ 
+    body > img.bg-pattern {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      z-index: 0;
+    }
+ 
+    body > svg.bg-lines {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    body > svg.bg-lines path {
+      stroke: #D9A93A;
+      stroke-width: 2;
+      stroke-dasharray: 6 6;
+      fill: none;
+      opacity: 0.7;
+    }
+ 
+    .container {
+      max-width: 28rem; 
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 2rem;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+ 
+    .logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .logos img.karaweik {
+      width: 3.5rem;
+      height: 3.5rem;
+      object-fit: contain;
+    }
+    .logos img.century {
+      width: 5rem;
+      height: auto;
+      object-fit: contain;
+    }
+ 
+    .text-line-1 {
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.3;
+      margin-bottom: 0.5rem;
+      font-weight: 400;
+      color: #000;
+    }
+    .text-line-1 .highlight {
+      color: #D9A93A;
+      font-weight: 600;
+    }
+ 
+    .text-line-2 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      color: #D9A93A;
+      text-shadow: 0 2px 2px rgba(0,0,0,0.25);
+    }
+ 
+    .locations {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem 1.5rem;
+      font-size: 16px;
+      font-weight: 600;
+      color: #000;
+      margin-bottom: 2rem;
+    }
+    .location-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .location-bullet {
+      width: 0.75rem;
+      height: 0.75rem;
+      background-color: #D9A93A;
+      border-radius: 0.125rem;
+      flex-shrink: 0;
+    }
+ 
+    .contact-btn {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    .contact-btn button {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background-color: #D9A93A;
+      border-radius: 9999px;
+      padding: 0.5rem 1.5rem;
+      color: #000;
+      font-weight: 600;
+      font-size: 16px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      border: none;
+      cursor: pointer;
+      transition: box-shadow 0.2s ease-in-out;
+    }
+    .contact-btn button:hover {
+      box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+    }
+    .contact-btn svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .contact-btn .phone-number {
+      font-weight: 700;
+      font-size: 18px;
+    }
+ 
+    .airplane {
+      position: absolute;
+      right: 1.5rem;
+      top: 280px;
+      width: 9rem;
+      height: 4rem;
+    }
+    .airplane img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+ 
+    .couple-container {
+      max-width: 20rem;
+      margin-left: auto;
+      margin-right: auto;
+      width: 100%;
+    }
+    .couple-container img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+ 
+    @media (max-width: 400px) {
+      .container {
+        max-width: 100%;
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      .airplane {
+        width: 7rem;
+        height: 3rem;
+        top: 240px;
+        right: 1rem;
+      }
+      .text-line-2 {
+        font-size: 20px;
+      }
+      .text-line-1 {
+        font-size: 16px;
+      }
+      .locations {
+        font-size: 14px;
+        gap: 0.5rem 1rem;
+      }
+      .contact-btn button {
+        font-size: 14px;
+        padding: 0.4rem 1rem;
+      }
+      .contact-btn .phone-number {
+        font-size: 16px;
+      }
+    }
